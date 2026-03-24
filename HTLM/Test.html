@@ -1,0 +1,204 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Mon stage web</title>
+    <style>
+      th, td {
+        padding: 4px;
+        text-align: center;
+      }
+      .header {
+        background-color: #707372;
+        padding: 8px;
+        text-align: center;
+        color: white;
+      }
+
+      .logo_ctinfodream {
+        height: 60px;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      /* Conteneur des onglets */
+      .tabs-container {
+        display: flex;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        width: 100%;
+        border-bottom: 2px solid #ffffff; /* Séparation fine entre les onglets */
+      }
+
+      .tabs {
+        position: relative;
+        display: flex;
+        flex: 1;
+        background-color: #F2A900; 
+        padding: 4px;
+        color: white;
+        text-decoration: none;
+        align-items: center;
+        justify-content: center;
+        margin-right: 4px;
+        border-right: 2px solid #ffffff; /* Augmentation de l'épaisseur de la bordure entre les onglets */
+        transition: background-color 0.3s ease; /* Transition pour adoucir le survol */
+      }
+
+      .tabs:last-of-type {
+        border-right: none; /* Pas de bordure sur le dernier onglet */
+      }
+
+      /* L'onglet principal survolé reste en orange */
+      .tabs:hover {
+        background-color: #707372; 
+      }
+
+
+      /* Comportement de la dropdown (sous-onglets) */
+      .tabs:hover .dropdown {
+        display: block;
+      }
+
+      .dropdown {
+        display: none;
+        position: absolute;
+        top: 100%;
+        background-color: #F2A900;
+        width: 100%;
+        border-top: 2px solid black; /* Bordure noire entre le sous-onglet et l'onglet principal */
+      }
+
+      .dropdown a {
+        display: block;
+        padding: 12px;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        border-bottom: 2px solid black; /* Bordure noire entre les sous-onglets */
+      }
+
+      .dropdown a:hover {
+        background-color: #707372;
+      }
+
+      .dropdown a:last-of-type {
+        border-bottom: none; /* Pas de bordure sur le dernier sous-onglet */
+      }
+
+      .organigramme {
+        width: 100%;
+      }
+
+      .h2 {
+        padding: 16px;
+        text-decoration: underline;
+      }
+
+      .table {
+        display: flex;
+        flex: 1;
+        padding: 4px;
+        margin-right: 4px;
+      }
+
+      td {
+        display: flex;
+        flex: 1;
+        width: 100%;
+      }
+
+      th {
+        text-align: right;
+      }
+
+      .Capture_d’écran_2024-12-05_141202 {
+        height: auto;
+        width: 100%;
+      }
+
+      .titre {
+        text-decoration-color: white;
+      }
+
+    </style>
+  </head>
+  <body>
+    <a href="../MonStageWeb/Mon stage web.html">
+      <img src="../MonStageWeb/images/AF Logo CT_V_POS_infodream v2.png" alt="logo" class="logo_ctinfodream">
+    </a>    
+    <header class="header">
+      <h1>Mon stage web</h1>
+    </header>
+
+    <!-- Onglets et sous-onglets -->
+    <div class="tabs-container">
+      <div class="tabs">
+        L'équipe
+        <div class="dropdown">
+          <a href="#">Membres</a>
+          <a href="#">Rôles</a>
+        </div>
+      </div>
+      <div class="tabs">
+        <a class="tabs" href="#">L'entreprise</a>
+        <div class="dropdown">
+          <a href="#">Historique</a>
+          <a href="#">Missions</a>
+        </div>
+      </div>
+      <a class="tabs" href="../MonStageWeb/HTLM/Introduction.html">Introduction</a>
+      <a class="tabs" href="../MonStageWeb/HTLM/La fiche d’identité de l’entreprise.html">La fiche d'identité de l'entreprise</a>
+      <div class="tabs">
+        <a class="tabs" href="../MonStageWeb/HTLM/Organigramme de l’entreprise et son activité.html">Organigramme de l’entreprise et son activité</a>
+        <div class="dropdown">
+          <a href="../MonStageWeb/HTLM/Organigramme de l’entreprise et son activité.html#L'organigramme">Organigramme</a>
+          <a href="#">Fonctions</a>
+        </div>
+      </div>
+      <a class="tabs" href="../MonStageWeb/HTLM/Le personnelle.html">Le personnel</a>
+      <a class="tabs" href="../MonStageWeb/HTLM/Etude d'une profession ou d'un poste de travail.html">Étude d'une profession</a>
+      <div class="tabs">
+        Une journée
+        <div class="dropdown">
+          <a href="#">Matin</a>
+          <a href="#">Après-midi</a>
+        </div>
+      </div>
+
+      <!-- Espacement -->
+      <div style="height: 10px; background-color: transparent;"></div>
+      <a class="tabs" href="../MonStageWeb/HTLM/Votre expérience au sein de l'entreprise.html">Votre expérience</a>
+      <a class="tabs" href="../MonStageWeb/HTLM/Conclusion.html">Conclusion</a>
+    </div>
+    
+    <!-- Contenu de la page -->
+    <main>
+      <!-- Article -->
+      <article>
+        <h2 id="Accueil" class="h2">Accueil</h2>
+        <p>
+          <strong>Nom : Bichet Grégoire</strong>
+        </p>
+        <p>
+          <strong>Classe : 3D</strong>
+        </p>
+        <p>
+          <strong>Établissement scolaire : Collège du chérant</strong>
+        </p>
+        <p>
+          <strong>Année scolaire : 2024 - 2025</strong> 
+        </p>
+        <p>
+          <strong>Lieu de stage : 725 Bd Robert Barrier, 73100 Aix-les-Bains</strong> 
+        </p>
+        <p>
+          <strong>Période du stage : 2 décembre au 6 décembre</strong> 
+        </p>
+        <img src="../MonStageWeb/images/Capture d'écran 2024-12-06 084253.png" alt="Photos" class="Capture_d’écran_2024-12-05_141202">
+      </article>
+    </main>
+  </body>
+</html>

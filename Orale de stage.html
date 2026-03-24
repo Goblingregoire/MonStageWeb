@@ -1,0 +1,259 @@
+<!DOCTYPE html> 
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oral de Stage 3ème - Grégoire Bichet</title>
+    <style>
+        /* Styles généraux */
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #1d1f20;
+            color: #F2A900;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            line-height: 1.5;
+        }
+
+        .carousel {
+            position: relative;
+            width: 80%;
+            height: 80%;
+            perspective: 1500px;
+        }
+
+        .slides {
+            display: flex;
+            transform-style: preserve-3d;
+            transition: transform 1.2s ease-in-out;
+            height: 100%;
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            backface-visibility: hidden;
+            transform-origin: center;
+            border-radius: 15px;
+            background: #333333;
+            border: 2px solid rgba(242, 169, 0.5);
+            box-shadow: 0 0 20px rgba(242, 169, 0.1);  /* Réduit la brillance */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .slide h1 {
+            font-size: 2.5rem;
+            text-shadow: 0 0 8px rgba(242, 169, 0.2), 0 0 15px rgba(242, 169, 0.1);
+            color: #F2A900;
+            margin-bottom: 20px;
+        }
+
+        .slide h2 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #F2A900;
+            font-weight: 400;
+            text-shadow: 0 0 8px rgba(242, 169, 0.2), 0 0 15px rgba(242, 169, 0.1);
+        }
+
+        .slide p {
+            font-size: 1rem;
+            max-width: 80%;
+            margin: 10px 0;
+            color: #F2A900;
+            text-shadow: 0 0 8px rgba(242, 169, 0.2), 0 0 15px rgba(242, 169, 0.1);
+
+        }
+
+        .slide img {
+            width: 40%;
+            border-radius: 10px;
+            margin-top: 20px;
+            transition: transform 0.8s ease, opacity 0.8s ease;
+            box-shadow: 0 0 15px rgba(242, 169, 0.2);  /* Moins brillant */
+        }
+
+        /* Effets 3D pour les diapositives */
+        .slide:nth-child(1) { transform: rotateY(0deg) translateZ(500px); }
+        .slide:nth-child(2) { transform: rotateY(72deg) translateZ(500px); }
+        .slide:nth-child(3) { transform: rotateY(144deg) translateZ(500px); }
+        .slide:nth-child(4) { transform: rotateY(216deg) translateZ(500px); }
+        .slide:nth-child(5) { transform: rotateY(288deg) translateZ(500px); }
+        .slide:nth-child(6) { transform: rotateY(360deg) translateZ(500px); }
+
+        /* Style pour le défilement de texte */
+        .code-box {
+            background-color: #000;
+            color: #0f0;
+            padding: 20px;
+            border-radius: 10px;
+            width: 70%;
+            max-width: 800px;
+            height: 200px;
+            overflow: hidden;
+            white-space: nowrap;
+            font-size: 1.2rem;
+            font-family: 'Courier New', Courier, monospace;
+            margin-top: 20px;
+            text-align: left;
+            box-shadow: 0 0 15px rgba(242, 169, 0.4);  /* Moins brillant */
+        }
+
+        .code-box pre {
+            margin: 0;
+            animation: scrollText 10s linear infinite;
+        }
+
+        @keyframes scrollText {
+            0% {
+                transform: translateY(100%);
+            }
+            100% {
+                transform: translateY(-100%);
+            }
+        }
+
+        /* Bouton plein écran */
+        .fullscreen-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 15px;
+            background-color: #F2A900;
+            color: #1c1c1c;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(242, 169, 0.7);
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .fullscreen-btn:hover {
+            background-color: #707372;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="carousel">
+        <div class="slides">
+            <div class="slide">
+                <h1>👨‍💻 Oral de Stage 3ème 🎤</h1>
+                <h2>Grégoire Bichet</h2>
+                <h2>Le métier de Développeur</h2>
+                <img src="../MonStageWeb/images/AF Logo CT_V_POS_infodream v2.png" alt="Logo CT InfoDream">
+            </div>
+            <div class="slide">
+                <h1>📜 Introduction</h1>
+                <h2>Présentation</h2>
+                <h2>Stage chez CT InfoDream</h2>
+                <h2>Pourquoi ce choix ? 🤔</h2>
+                <img src="../MonStageWeb/images/Capture d'écran 2024-12-06 084253.png" alt="Technologie">
+            </div>
+            <div class="slide">
+                <h1>🔧 Développement</h1>
+                <h2>Les Tâches Réalisées</h2>
+                <p>📦 Le Bureau CT InfoDream</p>
+                <p>💻 Le Métier de Développeur</p>
+                <p>🛠️ Tâches & Activités</p>
+                <div class="code-box">
+                    <pre>
+> # Développement du projet
+> print("Bienvenue dans le monde du code !")
+> # Création de logiciels et d'applications
+> def programmer():
+    return "Hello, world!"
+
+> programmer()  # Output: Hello, world!
+                    </pre>
+                </div>
+            </div>
+            <div class="slide">
+                <h1>💡 Conclusion</h1>
+                <p>🔑 Apport du Stage</p>
+                <p>🎯 Mon Orientation</p>
+                <p>✅ Points Positifs du Stage</p>
+                <p>❌ Points Négatifs du Stage</p>
+                <img src="../MonStageWeb/images/Accueil html.png" alt="Merci">
+            </div>
+            <div class="slide">
+                <h1>👋 FIN 👋</h1>
+                <p>Merci de m'avoir écouté !!! 🙏</p>
+                <p>Grégoire Bichet - 3°D</p>
+                <img src="../MonStageWeb/images/Site web 1.png" alt="Merci">
+            </div>
+        </div>
+    </div>
+
+    <!-- Bouton plein écran -->
+    <button class="fullscreen-btn" onclick="toggleFullscreen()">🖥️</button>
+
+    <script>
+        // Fonction pour passer en plein écran
+        function toggleFullscreen() {
+            if (document.documentElement.requestFullscreen) {
+                document.documentElement.requestFullscreen();
+            } else if (document.documentElement.mozRequestFullScreen) { // Firefox
+                document.documentElement.mozRequestFullScreen();
+            } else if (document.documentElement.webkitRequestFullscreen) { // Chrome, Safari
+                document.documentElement.webkitRequestFullscreen();
+            } else if (document.documentElement.msRequestFullscreen) { // IE/Edge
+                document.documentElement.msRequestFullscreen();
+            }
+        }
+
+        // Navigation avec les flèches du clavier
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+
+        // Fonction pour afficher la diapositive suivante
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlides();
+        }
+
+        // Fonction pour afficher la diapositive précédente
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlides();
+        }
+
+        // Mise à jour de la position des diapositives
+        function updateSlides() {
+            const angle = -currentSlide * 72;
+            document.querySelector('.slides').style.transform = `rotateY(${angle}deg)`;
+        }
+
+        // Événements clavier pour la navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+        // Ouvrir le fichier dans un nouvel onglet
+        window.open('file:///C:/Users/biche/OneDrive/Desktop/Stage/MonStageWeb/Mon%20stage%20web.html', '_blank');
+    }
+});
+
+
+    </script>
+</body>
+</html>

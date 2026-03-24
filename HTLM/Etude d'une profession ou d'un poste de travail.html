@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mon stage web</title>
+    <style>
+      th, td {
+        padding: 4px;
+        text-align: center;
+      }
+      .header {
+        background-color: #707372;
+        padding: 8px;
+        text-align: center;
+        color: white;
+      }
+
+      .logo_ctinfodream {
+        height: 60px;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(to bottom, #D0D3D2 , #F9C56A ); /* Gris vers orange */
+        color: #333; /
+      }
+
+      /* Conteneur des onglets */
+      .tabs-container {
+        display: flex;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        width: 100%;
+      }
+
+      .tabs {
+        position: relative;
+        display: flex;
+        flex: 1;
+        background-color: #F2A900; 
+        padding: 4px;
+        color: white;
+        text-decoration: none;
+        align-items: center;
+        justify-content: center;
+        margin-right: 4px;
+        transition: background-color 0.3s ease; /* Transition pour adoucir le survol */
+      }
+
+      .tabs:last-of-type {
+        margin-right: 0;
+        border-right: none; /* Pas de bordure sur le dernier onglet */
+      }
+
+      /* L'onglet principal survolé reste en orange */
+      .tabs:hover {
+        background-color: #707372; 
+      }
+
+      .tabs a {
+        color: white;
+        text-decoration: none;
+      }
+
+      /* Comportement de la dropdown (sous-onglets) */
+      .tabs:hover .dropdown {
+        display: block;
+      }
+
+      .dropdown {
+        display: none;
+        position: absolute;
+        top: 100%;
+        background-color: #F2A900;
+        width: 100%;
+        border-top: 2px solid black; /* Bordure noire entre le sous-onglet et l'onglet principal */
+        z-index: 10;
+      }
+
+      .dropdown a {
+        display: block;
+        padding: 12px;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        border-bottom: 2px solid black; /* Bordure noire entre les sous-onglets */
+      }
+
+      .dropdown a:hover {
+        background-color: #707372;
+      }
+
+      .dropdown a:last-of-type {
+        border-bottom: none; /* Pas de bordure sur le dernier sous-onglet */
+      }
+
+      .organigramme {
+        width: 100%;
+      }
+
+      .h2 {
+        padding: 16px;
+        text-decoration: underline;
+      }
+
+      .table {
+        display: flex;
+        flex: 1;
+        padding: 4px;
+        margin-right: 4px;
+      }
+
+      td {
+        display: flex;
+        flex: 1;
+        width: 100%;
+      }
+
+      th {
+        text-align: right;
+      }
+
+      .Capture_d’écran_2024-12-05_141202 {
+        height: auto;
+        width: 100%;
+      }
+
+      .titre {
+        text-decoration-color: white;
+      }
+      blockquote {
+            position: absolute;
+            top: 0;
+            right: 0;
+            margin: 10px;
+        }
+        .footer-right {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            margin: 10px;
+            font-size: 14px;
+            color: #333;
+        }
+        p {
+            font-family: 'Calibri', sans-serif;
+            font-size: 12pt; /* ou 16px, équivalent pour 12 points */
+        }
+    </style>
+  </head>
+  <body>
+    <a href="../Mon stage web.html">
+      <img src="../images/AF Logo CT_V_POS_infodream v2.png" alt="logo" class="logo_ctinfodream">
+    </a>   
+    <blockquote>Grégoire Bichet 3d</blockquote>
+    <header class="header">
+      <h1>Mon stage web</h1>
+    </header>
+    <div class="footer-right">6</div>
+    <!-- Onglets et sous-onglets -->
+    <div class="tabs-container">
+      <div class="tabs">
+        L'équipe
+        <div class="dropdown">
+          <a href="#">Membres</a>
+          <a href="#">Rôles</a>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <a class="tabs" href="#">L'entreprise</a>
+        <div class="dropdown">
+          <a href="#">Historique</a>
+          <a href="#">Missions</a>
+        </div>
+      </div>
+
+      <a class="tabs" href="../HTLM/Introduction.html">Introduction</a>
+      <a class="tabs" href="../HTLM/La fiche d’identité de l’entreprise.html">La fiche d'identité de l'entreprise</a>
+
+      <div class="tabs">
+        <a class="tabs" href="../HTLM/Organigramme de l’entreprise et son activité.html">Organigramme de l'entreprise et son activité</a>
+        <div class="dropdown">
+          <a href="../HTLM/Organigramme de l’entreprise et son activité.html#L'organigramme">Organigramme</a>
+          <a href="#">Fonctions</a>
+        </div>
+      </div>
+
+      <a class="tabs" href="../HTLM/Le personnelle.html">Le personnel</a>
+        <a class="tabs" href="../HTLM/Etude d'une profession ou d'un poste de travail.html">Etude d'une profession ou d'un poste de travail</a>
+
+      <div class="tabs">
+        <a class="tabs" href="../HTLM/Une journée en stage.html">Une journée en stage</a>
+        <div class="dropdown">
+          <a href="#">Matin</a>
+          <a href="#">Après-midi</a>
+        </div>
+      </div>
+
+      <div style="height: 10px; background-color: transparent;"></div>
+      <a class="tabs" href="../HTLM/Votre expérience au sein de l'entreprise.html">Votre expérience au sein de l'entreprise</a>
+      <a class="tabs" href="../HTLM/Conclusion.html">Conclusion</a>    
+    </div>
+
+    <!-- Ici nous mettons le contenu de la page -->
+    <main>
+      <!-- Il contient un article -->
+      <article>
+        <h2 class="h2" id="Etude">V. Etude d'une profession ou d'un poste de travail</h2>
+        <p>
+          Profession : Développeur
+          <p>
+          </p>
+          <strong>Source :</strong> Onicep
+          <h3>Nature du travail, description des tâches :</h3>
+          - Concevoir et développer des solutions informatiques
+Le développeur est chargé de créer des applications, logiciels ou systèmes en fonction des besoins exprimés par un client ou une entreprise. Il rédige un cahier des charges technique après avoir compris les attentes du client, puis développe le code correspondant.
+Il peut travailler sur différents projets : applications web, mobiles, logiciels embarqués ou encore systèmes d’intelligence artificielle. Le travail inclut la conception, le test, la maintenance et parfois l’amélioration des solutions existantes.
+<h3>- Collaborer avec une équipe</h3>
+Le développeur travaille souvent en équipe avec des chefs de projets, des designers, des ingénieurs systèmes ou d’autres développeurs. Cette collaboration est essentielle pour assurer la cohérence technique et visuelle du produit. Les méthodes agiles, comme Scrum, favorisent cette organisation collaborative.
+<h3>- Maintenir et optimiser les logiciels</h3>
+Une fois le produit livré, le développeur assure sa maintenance : correction des bugs, mise à jour pour compatibilité avec de nouveaux systèmes ou optimisation des performances.
+<h3>Les responsabilités :</h3>
+Le développeur doit garantir un produit fonctionnel, sécurisé et performant. Sa responsabilité inclut la gestion des données sensibles (dans le cadre de la RGPD, par exemple), l’accessibilité, ainsi que la pérennité des logiciels développés. Les délais et budgets étant parfois contraints, il doit respecter ces exigences tout en livrant des solutions fiables.
+<h3>Les lieux de travail :</h3>  
+Les développeurs travaillent principalement dans des bureaux ou en télétravail, sur des ordinateurs équipés de logiciels spécifiques. Ils peuvent aussi être présents chez les clients pour la mise en place des solutions ou lors des phases de formation des utilisateurs.
+<h3>L’atmosphère de travail :</h3>
+L’atmosphère varie selon la taille et la culture de l’entreprise. Dans une start-up, l’environnement est souvent dynamique et informel, tandis que dans une grande entreprise, il peut être plus structuré. Le travail en équipe est primordial, avec une communication régulière entre collègues pour s’assurer que les projets avancent comme prévu. Chez CT infodream les salariés travaillent en open space et en ilots mais l’environnement reste calme et l’ambiance de travail est agréable.      
+<h3>Le matériel utilisé :</h3>
+<strong>•	Ordinateurs puissants adaptés au développement logiciel.</strong>
+<p>
+</p>
+<strong>•	Environnements de développement intégrés (IDE) comme Visual Studio, IntelliJ IDEA, ou PyCharm.</strong>
+<p>
+</p>
+<strong>•	Outils de gestion de projet : GitHub, Jira, Trello, Azure DevOps.</strong>
+<p>
+</p>
+<strong>•	Langages de programmation : Python, Java, C++, JavaScript, et d'autres selon les besoins des projets.</strong>
+<p>
+</p>
+<strong>•	Bases de données : MySQL, PostgreSQL, MongoDB, et SQL Server pour la gestion des données.</strong>
+<p>
+</p>
+<strong>•	Logiciels spécifiques utilisés chez CT Infodream : Visual Studio 2022, Azure DevOps, et SQL Server.</strong>
+<h3>Compétences requises :</h3>
+<h4>- Compétences techniques</h4>
+Maîtrise des langages de programmation, connaissance des algorithmes et des structures de données, compréhension des architectures logicielles et de la sécurité informatique.
+<h4>- Esprit analytique</h4>
+Capacité à résoudre des problèmes complexes, à analyser des besoins et à trouver des solutions efficaces et élégantes.
+<h4>- Organisation et gestion du stress</h4>
+Respecter les délais dans un environnement exigeant, tout en restant réactif face aux changements et aux imprévus.
+<h4>- Collaboration et communication</h4>
+Savoir travailler en équipe, transmettre clairement des idées et des solutions techniques, et comprendre les besoins des clients ou des chefs de projet.
+<h3>Les qualifications exigées :</h3>
+<strong>•	Bac +2 à Bac +5</strong> selon les responsabilités (BUT/BTS informatique, licences professionnelles, écoles d’ingénieurs, ou masters spécialisés).
+<p>
+</p>
+•	Certifications spécifiques selon les langages ou domaines (Java, AWS, sécurité informatique, etc.).
+</p>
+      </article>

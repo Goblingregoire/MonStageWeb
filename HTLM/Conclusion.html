@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mon stage web</title>
+    <style>
+      th, td {
+        padding: 4px;
+        text-align: center;
+      }
+      .header {
+        background-color: #707372;
+        padding: 8px;
+        text-align: center;
+        color: white;
+      }
+
+      .logo_ctinfodream {
+        height: 60px;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(to bottom, #D0D3D2 , #F9C56A ); /* Gris vers orange */
+        color: #333; /
+      }
+
+      /* Conteneur des onglets */
+      .tabs-container {
+        display: flex;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        width: 100%;
+      }
+
+      .tabs {
+        position: relative;
+        display: flex;
+        flex: 1;
+        background-color: #F2A900; 
+        padding: 4px;
+        color: white;
+        text-decoration: none;
+        align-items: center;
+        justify-content: center;
+        margin-right: 4px;
+        transition: background-color 0.3s ease; /* Transition pour adoucir le survol */
+      }
+
+      .tabs:last-of-type {
+        margin-right: 0;
+        border-right: none; /* Pas de bordure sur le dernier onglet */
+      }
+
+      /* L'onglet principal survolé reste en orange */
+      .tabs:hover {
+        background-color: #707372; 
+      }
+
+      .tabs a {
+        color: white;
+        text-decoration: none;
+      }
+
+      /* Comportement de la dropdown (sous-onglets) */
+      .tabs:hover .dropdown {
+        display: block;
+      }
+
+      .dropdown {
+        display: none;
+        position: absolute;
+        top: 100%;
+        background-color: #F2A900;
+        width: 100%;
+        border-top: 2px solid black; /* Bordure noire entre le sous-onglet et l'onglet principal */
+        z-index: 10;
+      }
+
+      .dropdown a {
+        display: block;
+        padding: 12px;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        border-bottom: 2px solid black; /* Bordure noire entre les sous-onglets */
+      }
+
+      .dropdown a:hover {
+        background-color: #707372;
+      }
+
+      .dropdown a:last-of-type {
+        border-bottom: none; /* Pas de bordure sur le dernier sous-onglet */
+      }
+
+      .organigramme {
+        width: 100%;
+      }
+
+      .h2 {
+        padding: 16px;
+        text-decoration: underline;
+      }
+
+      .table {
+        display: flex;
+        flex: 1;
+        padding: 4px;
+        margin-right: 4px;
+      }
+
+      td {
+        display: flex;
+        flex: 1;
+        width: 100%;
+      }
+
+      th {
+        text-align: right;
+      }
+
+      .Capture_d’écran_2024-12-05_141202 {
+        height: auto;
+        width: 100%;
+      }
+
+      .titre {
+        text-decoration-color: white;
+      }
+      blockquote {
+            position: absolute;
+            top: 0;
+            right: 0;
+            margin: 10px;
+        }
+        .footer-right {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            margin: 10px;
+            font-size: 14px;
+            color: #333;
+        }
+        p {
+            font-family: 'Calibri', sans-serif;
+            font-size: 12pt; /* ou 16px, équivalent pour 12 points */
+        }
+    </style>
+  </head>
+  <body>
+    <a href="../Mon stage web.html">
+      <img src="../images/AF Logo CT_V_POS_infodream v2.png" alt="logo" class="logo_ctinfodream">
+    </a>   
+    <blockquote>Grégoire Bichet 3d</blockquote>
+    <header class="header">
+      <h1>Mon stage web</h1>
+    </header>
+    <div class="footer-right">9</div>
+    <!-- Onglets et sous-onglets -->
+    <div class="tabs-container">
+      <div class="tabs">
+        L'équipe
+        <div class="dropdown">
+          <a href="#">Membres</a>
+          <a href="#">Rôles</a>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <a class="tabs" href="#">L'entreprise</a>
+        <div class="dropdown">
+          <a href="#">Historique</a>
+          <a href="#">Missions</a>
+        </div>
+      </div>
+
+      <a class="tabs" href="../HTLM/Introduction.html">Introduction</a>
+      <a class="tabs" href="../HTLM/La fiche d’identité de l’entreprise.html">La fiche d'identité de l'entreprise</a>
+
+      <div class="tabs">
+        <a class="tabs" href="../HTLM/Organigramme de l’entreprise et son activité.html">Organigramme de l'entreprise et son activité</a>
+        <div class="dropdown">
+          <a href="../HTLM/Organigramme de l’entreprise et son activité.html#L'organigramme">Organigramme</a>
+          <a href="#">Fonctions</a>
+        </div>
+      </div>
+
+      <a class="tabs" href="../HTLM/Le personnelle.html">Le personnel</a>
+        <a class="tabs" href="../HTLM/Etude d'une profession ou d'un poste de travail.html">Etude d'une profession ou d'un poste de travail</a>
+
+      <div class="tabs">
+        <a class="tabs" href="../HTLM/Une journée en stage.html">Une journée en stage</a>
+        <div class="dropdown">
+          <a href="#">Matin</a>
+          <a href="#">Après-midi</a>
+        </div>
+      </div>
+
+      <div style="height: 10px; background-color: transparent;"></div>
+      <a class="tabs" href="../HTLM/Votre expérience au sein de l'entreprise.html">Votre expérience au sein de l'entreprise</a>
+      <a class="tabs" href="../HTLM/Conclusion.html">Conclusion</a>    
+    </div>  
+    </div>
+
+    <!-- Ici nous mettons le contenu de la page -->
+    <main>
+      <!-- Il contient un article -->
+      <article>
+        <h2 class="h2" id="Conclusion">VIII. Conclusion</h2>
+        <p>
+<h3>Les aspects positifs :</h3>
+Les aspects positifs de ce stage d’observation chez CT InfoDream sont nombreux. J’ai pris beaucoup de plaisir à coder en html et en css, à réaliser des exercices de codage, à réaliser un site et assister aux réunions. Ce qui m’a surtout plu c’est d’avoir pu découvrir les différentes facettes du métier de développeur.
+<h3>L’aspect négatif :</h3>
+Le seul aspect négatif qui peut découler de ce stage, est le fait que j’ai assisté à une réunion le mardi 3 décembre, cette réunion a lieu 2 fois par an, elle a duré 3h est c’était un peu long et je n’ai pas tout compris.
+<p>
+</p>
+Pour conclure cette expérience professionnelle a été productive dans l’appréhension de mon futur métier. Celle-ci a validée ma voie professionnelle, en tant que futur développeur. Par ailleurs, j’ai l’intention de continuer un autre stage chez StudioXP que j’ai déjà suivi 5 fois.     
+        </p>
+      </article>
